@@ -1,0 +1,2 @@
+[urirun.bindings]
+signal = urirun_connector_signal.core:urirun_bindings

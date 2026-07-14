@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "urirun-connector-signal"
+version = "0.1.0"
+description = "Wiadomości Signal jako proces URI: send (reversible)/delete/list — signal-cli lub mock (signal://)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Tom Sapletta" }]
+dependencies = ["urirun>=0.4.14"]
+[project.entry-points."urirun.bindings"]
+signal = "urirun_connector_signal.core:urirun_bindings"
+[tool.setuptools.packages.find]
+include = ["urirun_connector_signal*"]

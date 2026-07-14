@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+tests/test_signal.py
+urirun_connector_signal/__init__.py
+urirun_connector_signal/core.py
+urirun_connector_signal.egg-info/PKG-INFO
+urirun_connector_signal.egg-info/SOURCES.txt
+urirun_connector_signal.egg-info/dependency_links.txt
+urirun_connector_signal.egg-info/entry_points.txt
+urirun_connector_signal.egg-info/requires.txt
+urirun_connector_signal.egg-info/top_level.txt

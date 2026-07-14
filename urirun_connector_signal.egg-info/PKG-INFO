@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: urirun-connector-signal
+Version: 0.1.0
+Summary: Wiadomości Signal jako proces URI: send (reversible)/delete/list — signal-cli lub mock (signal://).
+Author: Tom Sapletta
+License: Apache-2.0
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: urirun>=0.4.14
+
+signal:// — wiadomości Signal (send/reply/delete/list/inbox), signal-cli lub mock.
+
+- `signal://message/command/send` — wyślij (reversible: inverse = delete-for-everyone)
+- `signal://message/command/reply` — odpowiedz na OSTATNIĄ odebraną wiadomość (adresat = jej nadawca)
+- `signal://message/command/delete` — inverse send'a
+- `signal://messages/query/inbox` — odebrane (signal-cli receive / mock `SIGNAL_INBOX`), `last` = cel reply
+- `signal://messages/query/list` — outbox (verify:// postcondition)
